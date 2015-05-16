@@ -7,6 +7,10 @@ https://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Datasheet.pdf
 
 https://www.fairchildsemi.com/datasheets/TI/TIP120.pdf
 
+###Schottky Rectifier (Diode)###
+
+http://www.mccsemi.com/up_pdf/sr1045(r-6).pdf
+
 ###Voltage Regulator###
 
 https://www.fairchildsemi.com/datasheets/lm/lm7805.pdf
